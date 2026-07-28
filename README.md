@@ -4,7 +4,11 @@
 > à partir de 123 849 offres publiées sur LinkedIn en 2023–2024.
 
 ---
+## 🌐 Dashboard en ligne
 
+**Voir le dashboard interactif :**
+https://tinhinaneba.github.io/linkedin-eda-emploi-tech/
+---
 ##  Objectif
 
 Explorer et visualiser les tendances du marché de l'emploi tech :
